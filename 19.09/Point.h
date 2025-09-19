@@ -1,0 +1,31 @@
+#pragma once
+#include <string>
+using namespace std;
+
+class Product
+{
+	string name;
+	string category;
+	double price;
+	double weight;
+
+public:
+	Product();
+	Product(string n, string c, double p, double we);
+	void Print();
+	void Init(string n, string c, double p, double we);
+	void Input();
+	void SetName(string n);
+	string GetName();
+	void SetCategory(string c);
+	string GetCategory();
+
+	void SetPrice(double p);
+	double GetPrice();
+
+	void SetWeight(double w);
+	double GetWeight();
+
+
+};
+
